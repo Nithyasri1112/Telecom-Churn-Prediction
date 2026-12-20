@@ -28,7 +28,6 @@ The project helps understand customer behavior and provides insights into custom
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
 
 ## 📊 Dataset Information
 
@@ -117,9 +116,3 @@ The model combines predictions from multiple Decision Trees to estimate a numeri
 - Model evaluation using classification and regression metrics.
 - Visualizing individual Decision Trees within a Random Forest.
   
-## 👩‍💻 Author
-
-**NITHYASRI P**
-
-Machine Learning | Python | Data Analytics
-```
